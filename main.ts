@@ -44,6 +44,6 @@ const caps = {
 };
 
 const dossier = buildDossier(outputDir, caps);
-writeFileSync(join(outputDir, 'dossier.json'), `${JSON.stringify(dossier, null, 2)}\n`, 'utf8');
+writeFileSync(join(outputDir, 'dossier.json'), dossier);
 
 console.log(`BotArena selesai dipaketkan ke ${outputDir}: game/, screenshots/, dossier.json.`);
