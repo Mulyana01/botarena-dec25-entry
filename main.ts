@@ -39,7 +39,7 @@ if (existsSync(screenshotsSource)) {
 }
 
 const caps = {
-  text_max_bytes: 1572864,
+  text_max_bytes: 163840,
   screenshots: { max: 4, max_bytes: 262144 },
 };
 
